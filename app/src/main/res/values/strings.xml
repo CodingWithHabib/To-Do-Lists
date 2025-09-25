@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">To Do Lists</string>
+    <string name="note_title">Note Title</string>
+    <string name="note_description">Note Description</string>
+    <string name="save_note">Save Note</string>
+    <string name="my_notes">My Notes</string>
+    <string name="add_note">Add Note</string>
+    <string name="sample_title">Sample Title</string>
+    <string name="this_is_a_short_note_description">This is a short note description...</string>
+    <string name="_12_45_pm">12:45 PM</string>
+    <string name="note_description_goes_here">Note description goes here</string>
+    <string name="_25_sep_2025_10_30">25 Sep 2025, 10:30</string>
+    <string name="sample_description_text_goes_here">Sample description text goes here...</string>
+    <string name="_24_sep_2025_10_30">24 Sep 2025, 10:30</string>
+    <string name="sample_note_title">Sample Note Title</string>
+</resources>
